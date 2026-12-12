@@ -3,7 +3,7 @@
 <template>
   <div>
     <header class="shadow-sm">
-      <h1>NSWER Calendar Admin Tools</h1>
+      <h1 class="heading mx-auto p-4">NSWER Calendar Admin Tools</h1>
       <nav class="container mx-auto p-4 flex justify-between">
         <ul class="flex gap-4">
           <li><NuxtLink to="/">Home</NuxtLink></li>
