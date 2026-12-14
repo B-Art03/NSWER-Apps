@@ -3,7 +3,7 @@
 </script>
 
 <template>
-
+Wiki
 </template>
 
 <style scoped>
