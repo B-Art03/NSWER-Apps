@@ -3,10 +3,12 @@
 </script>
 
 <template>
-About
+  <hr>
+  About
   <ul>
-    <li></li>
+    <li>Reach out Discord @b_art03 or Twitter @NMIXXBricks</li>
   </ul>
+  <hr>
 </template>
 
 <style scoped>

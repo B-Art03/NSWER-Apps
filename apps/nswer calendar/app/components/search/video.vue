@@ -3,7 +3,7 @@
 </script>
 
 <template>
-Series
+
 </template>
 
 <style scoped>

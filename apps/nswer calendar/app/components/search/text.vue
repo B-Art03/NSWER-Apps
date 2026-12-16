@@ -3,7 +3,7 @@
 </script>
 
 <template>
-Content
+
 </template>
 
 <style scoped>

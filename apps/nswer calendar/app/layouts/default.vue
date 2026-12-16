@@ -44,9 +44,7 @@ const items2: NavigationMenuItem[] = [
   }
 ]
 
-function openSettings() {
-  console.log('Opening Settings')
-}
+const openSettings = ref(false)
 
 </script>
 
@@ -56,28 +54,40 @@ function openSettings() {
       <img src="/icon-green.svg" alt="My Site" class="h-6 w-auto">
     </template>
 
-    <UNavigationMenu :items="items" />
+    <UNavigationMenu :items="items" color="primary" :ui="{
+      list: 'gap-2',
+      link: 'px-5 py-2.5 text-base'
+      }"/>
 
     <template #right>
       <UColorModeButton class="button"/>
 
-      <UTooltip text="Open Settings"">
-        <UButton
-            color="neutral"
-            variant="ghost"
-            @click="openSettings"
-            icon="i-lucide-settings"
-            aria-label="Settings"
-            class="button"
-        />
-      </UTooltip>
+      <UModal
+          v-model:open="openSettings"
+          title="Settings"
+          description="Manage your preferences"
+          :ui="{
+      content: 'max-w-[95vw] w-[95vw] h-[90vh]',
+      body: 'overflow-y-auto'
+    }"
+      >
+        <UButton label="Settings" icon="i-lucide-settings" color="neutral" variant="ghost" aria-label="Settings"/>
+
+        <template #body>
+          <Settings></Settings>
+        </template>
+
+        <template #footer="{ close }">
+          <UButton label="Cancel" color="neutral" variant="outline" @click="close" />
+          <UButton label="Save" />
+        </template>
+      </UModal>
     </template>
+
     <template #body>
       <UNavigationMenu :items="items" orientation="vertical" class="-mx-2.5" />
     </template>
-    <template #bottom>
 
-    </template>
   </UHeader>
 
   <UMain>
@@ -126,7 +136,5 @@ function openSettings() {
 </template>
 
 <style>
-.router-link-exact-active {
-  color: #51cbe8;
-}
+
 </style>

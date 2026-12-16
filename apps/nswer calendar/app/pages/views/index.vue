@@ -3,12 +3,13 @@
 </script>
 
 <template>
-<h1>Views</h1>
+
+  <div>
+    <CalendarViewSelector></CalendarViewSelector>
+  </div>
+
 </template>
 
 <style scoped>
-h1 {
-  padding: 1rem;
-  font-size: 2rem;
-}
+
 </style>
