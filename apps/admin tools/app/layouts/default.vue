@@ -5,70 +5,31 @@ const route = useRoute()
 
 const items = computed<NavigationMenuItem[]>(() => [
   {
-    label: 'Calendar',
-    to: '/views',
-    active: route.path.startsWith('/views')
+    label: 'Add Content',
+    to: '/import',
+    active: route.path.startsWith('/import')
   },
   {
-    label: 'Search',
-    to: '/search',
-    active: route.path.startsWith('/search')
+    label: 'Edit Content',
+    to: '/editcontent',
+    active: route.path.startsWith('/editcontent')
   },
   {
-    label: 'Wiki',
-    to: '/wiki',
-    active: route.path.startsWith('/wiki')
+    label: 'Edit Website Display',
+    to: '/editdisplay',
+    active: route.path.startsWith('/editdisplay')
   },
   {
-    label: 'NSWER',
-    to: '/nswer',
-    active: route.path.startsWith('/nswer')
+    label: 'Transcribe Content',
+    to: '/transcribe',
+    active: route.path.startsWith('/transcribe')
   }
 ])
-
-const items2: NavigationMenuItem[] = [
-  {
-    label: 'Figma Kit',
-    to: 'https://go.nuxt.com/figma-ui',
-    target: '_blank'
-  },
-  {
-    label: 'Playground',
-    to: 'https://stackblitz.com/edit/nuxt-ui',
-    target: '_blank'
-  },
-  {
-    label: 'Releases',
-    to: 'https://github.com/nuxt/ui/releases',
-    target: '_blank'
-  }
-]
 
 const openSettings = ref(false)
 </script>
 <template>
-  <div>
-    <header class="shadow-sm">
-      <h1 class="heading mx-auto p-4">NSWER Calendar Admin Tools</h1>
-      <nav class="container mx-auto p-4 flex justify-between">
-        <ul class="flex gap-4">
-          <li><NuxtLink to="/">Home</NuxtLink></li>
-          <li><NuxtLink to="/import">Import & Add Content</NuxtLink></li>
-          <li><NuxtLink to="/editcontent">Edit Existing Content</NuxtLink></li>
-          <li><NuxtLink to="/editdisplay">Edit Website Display</NuxtLink></li>
-          <li><NuxtLink to="/transcribe">Transcribe Content</NuxtLink></li>
-        </ul>
-        <UColorModeButton />
-      </nav>
-    </header>
-    <hr>
-  </div>
-  <div class="container mx-auto p-4">
-    <slot />
-  </div>
   <footer>
-    <p>This site provides tools you need to maintain the NSWER Calendar. You can manipulate pretty much all content from here. Editing the underlying structure and functionality is not possible. However, you're welcome to check out the code on GitHub and make pull requests.</p>
-    <p>(put github link here or in footer)</p>
   </footer>
   <UHeader :ui="{ root: 'static' }">
     <template #title>
@@ -116,27 +77,26 @@ const openSettings = ref(false)
       <slot />
     </div>
   </UMain>
+  <hr>
   <UFooter>
-    <template #left>
-      <p>...</p>
-    </template>
-
-    <UNavigationMenu :items="items2" variant="link" />
+    <p>This site provides tools you need to maintain the NSWER Calendar. You can manipulate pretty much all content from here. Editing the underlying structure and functionality is not possible. However, you're welcome to check out the code on GitHub and make pull requests.</p>
 
     <template #right>
-      <UButton
-          icon="i-simple-icons-discord"
-          color="neutral"
-          variant="ghost"
-          to="https://go.nuxt.com/discord"
-          target="_blank"
-          aria-label="Discord"
-      />
-      <UTooltip text="Open on GitHub" :kbds="['meta', 'G']">
+      <UTooltip text="DM me">
+        <UButton
+            icon="i-simple-icons-x"
+            color="neutral"
+            variant="ghost"
+            to="https://x.com/NMIXXBricks"
+            target="_blank"
+            aria-label="Twitter"
+        />
+      </UTooltip>
+      <UTooltip text="View Project on GitHub">
         <UButton
             color="neutral"
             variant="ghost"
-            to="https://github.com/nuxt/ui"
+            to="https://github.com/B-Art03/NSWER-Apps"
             target="_blank"
             icon="i-simple-icons-github"
             aria-label="GitHub"
@@ -148,7 +108,5 @@ const openSettings = ref(false)
 </template>
 
 <style scoped>
-  .router-link-exact-active {
-    color: #12b488;
-  }
+
 </style>
