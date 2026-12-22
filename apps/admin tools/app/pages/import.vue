@@ -3,15 +3,8 @@
 </script>
 
 <template>
-  <h2>Import & Add Content</h2>
-  <ul>
-    <li>Content Stack</li>
-    <li>Feed</li>
-    <li>Insert Link</li>
-  </ul>
-  <hr>
   <ContentImporter></ContentImporter>
-  <hr>
+  <USeparator color="primary" type="solid" size="lg" class="p-5 rounded-sm"/>
   <ContentStack></ContentStack>
 </template>
 
