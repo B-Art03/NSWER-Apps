@@ -5,24 +5,24 @@ const route = useRoute()
 
 const items = computed<NavigationMenuItem[]>(() => [
   {
-    label: 'Add Content',
-    to: '/import',
-    active: route.path.startsWith('/import')
+    label: 'Content',
+    to: '/content',
+    active: route.path.startsWith('/content')
   },
   {
-    label: 'Edit Content',
-    to: '/editcontent',
-    active: route.path.startsWith('/editcontent')
-  },
-  {
-    label: 'Edit Website Display',
-    to: '/editdisplay',
-    active: route.path.startsWith('/editdisplay')
-  },
-  {
-    label: 'Transcribe Content',
+    label: 'Transcribe',
     to: '/transcribe',
     active: route.path.startsWith('/transcribe')
+  },
+  {
+    label: 'Edit Other',
+    to: '/editother',
+    active: route.path.startsWith('/editother')
+  },
+  {
+    label: 'NSWER Page',
+    to: '/nswerpage',
+    active: route.path.startsWith('/nswerpage')
   }
 ])
 

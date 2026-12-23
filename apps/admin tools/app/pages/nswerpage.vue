@@ -5,9 +5,8 @@
 <template>
   <h2>Edit Website Display</h2>
   <ul>
-    <li>Edit Event</li>
-    <li>Write Wiki Articles</li>
     <li>Edit Featured Section</li>
+    <li>Rest Coming Later</li>
   </ul>
 </template>
 
