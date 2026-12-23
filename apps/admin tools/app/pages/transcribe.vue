@@ -3,7 +3,11 @@
 </script>
 
 <template>
-  <h2>Transcribe Content</h2>
+  <div class="p-5">
+    <h2 class="text-4xl">Transcribe Content</h2>
+    <ContentLoader/>
+  </div>
+
 </template>
 
 <style scoped>

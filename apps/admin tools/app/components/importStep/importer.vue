@@ -39,11 +39,7 @@ async function onSubmit(event: FormSubmitEvent<Schema>) {
 
     <div>
       <h3 class="text-xl">2 Edit Existing Content</h3>
-
-      <div class="flex gap-2 py-5">
-        <UInput variant="outline" placeholder="Search..." size="xl" class="w-[90%] py-5"/>
-        <UButton class="w-[15%] h-[40px] justify-center" size="sm" @click="onAutoFill">Search</UButton>
-      </div>
+      <ContentLoader/>
     </div>
 
     <USeparator color="primary" type="solid" label="OR" class="py-5"/>
